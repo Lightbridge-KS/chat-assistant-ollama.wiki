@@ -5,7 +5,8 @@
 ```conf
 # Proxy Ollama API requests to the Ollama server
     location /radchat/api/ollama/api/chat {
-
+        
+        client_max_body_size 20M;
         # Proxy to Ollama server at 10.6.135.213:80
         proxy_pass http://10.6.135.213/api/chat;
 
